@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- two coffee cups on a table -->
+  <ellipse cx="200" cy="360" rx="150" ry="12" fill="#B68A79" opacity="0.25"/>
+  <g fill="#F0E9DC" stroke="#B68A79" stroke-width="5">
+    <path d="M130 300 h90 v50 a22 22 0 0 1 -22 22 h-46 a22 22 0 0 1 -22 -22 z"/>
+    <path d="M220 316 h18 a14 14 0 0 1 0 28 h-12"/>
+    <path d="M255 300 h90 v50 a22 22 0 0 1 -22 22 h-46 a22 22 0 0 1 -22 -22 z"/>
+    <path d="M345 316 h18 a14 14 0 0 1 0 28 h-12"/>
+  </g>
+  <!-- steam -->
+  <g fill="none" stroke="#B68A79" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M168 270 q-8 -20 4 -36"/>
+    <path d="M180 270 q-8 -20 4 -36"/>
+    <path d="M296 270 q-8 -20 4 -36"/>
+    <path d="M308 270 q-8 -20 4 -36"/>
+  </g>
+  <!-- heart between cups -->
+  <path d="M200 250 c-4 -10 -18 -10 -18 0 c0 8 12 14 18 20 c6 -6 18 -12 18 -20 c0 -10 -14 -10 -18 0" fill="#B68A79"/>
+  <text x="60" y="440" font-family="Georgia, serif" font-size="20" fill="#B68A79" opacity="0.7">Две чашки кофе</text>
+</svg>

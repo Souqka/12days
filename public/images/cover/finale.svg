@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- final page: an open book with a spark -->
+  <g stroke="#501E2B" stroke-width="4" fill="#F0E9DC">
+    <path d="M80 150 Q200 110 320 150 L320 380 Q200 340 80 380 Z"/>
+    <path d="M80 150 Q200 190 320 150 L320 380 Q200 420 80 380 Z" opacity="0"/>
+  </g>
+  <path d="M200 130 L200 400" stroke="#501E2B" stroke-width="3" opacity="0.4"/>
+  <!-- spark/final surprise -->
+  <path d="M200 210 l10 20 l20 10 l-20 10 l-10 20 l-10 -20 l-20 -10 l20 -10 z" fill="#C68F91"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#501E2B" opacity="0.7">Последняя страница</text>
+</svg>

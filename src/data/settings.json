@@ -1,0 +1,26 @@
+{
+  "title": "14 дней до…",
+  "subtitle": "14 ДНЕЙ ВНЕ СЦЕНАРИЯ.",
+  "tagline": "Маленькое приключение, созданное только для тебя.",
+  "edition": "ЗИМНИЙ ВЫПУСК",
+  "startDate": "2026-12-14",
+  "timezone": "Europe/Moscow",
+  "unlockTime": "09:00",
+  "unlockMode": "sequence",
+  "opening": {
+    "firstTaskUnlocked": true,
+    "allowMultipleAvailable": true
+  },
+  "appearance": {
+    "grain": true,
+    "showTeasersWhenLocked": false
+  },
+  "animations": {
+    "enabled": true,
+    "durationMs": 420
+  },
+  "progress": {
+    "storeKey": "advent-14-days-progress",
+    "resetCommand": "reset-advent"
+  }
+}

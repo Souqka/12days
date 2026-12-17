@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- train + one station -->
+  <g stroke="#69866C" stroke-width="4" fill="#F0E9DC">
+    <rect x="120" y="190" width="160" height="90" rx="10"/>
+    <rect x="120" y="170" width="160" height="24" rx="10" fill="#69866C"/>
+    <circle cx="148" cy="322" r="18" fill="#69866C"/>
+    <circle cx="252" cy="322" r="18" fill="#69866C"/>
+    <path d="M120 232 h160 M120 250 h160" stroke="#69866C" opacity="0.4"/>
+  </g>
+  <!-- station signpost -->
+  <path d="M330 360 M300 360 L360 360" stroke="#69866C" stroke-width="4"/>
+  <text x="250" y="380" font-family="Georgia, serif" font-size="18" fill="#69866C" opacity="0.7">1 остановка</text>
+  <!-- rail line -->
+  <path d="M70 360 L330 360" stroke="#69866C" stroke-width="3" opacity="0.4"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#69866C" opacity="0.7">Одна остановка отсюда</text>
+</svg>

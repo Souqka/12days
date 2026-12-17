@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- winding long path + bench -->
+  <path d="M340 470 C300 380 380 360 300 290 C240 240 320 200 240 150 C180 120 260 100 200 70" fill="none" stroke="#69866C" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <!-- bench -->
+  <g stroke="#69866C" stroke-width="4" fill="#F0E9DC">
+    <rect x="76" y="250" width="120" height="8" rx="4"/>
+    <rect x="86" y="258" width="8" height="40"/>
+    <rect x="178" y="258" width="8" height="40"/>
+    <rect x="80" y="268" width="112" height="8" rx="4"/>
+  </g>
+  <text x="76" y="322" font-family="Georgia, serif" font-size="20" fill="#69866C" opacity="0.7">Скамейка</text>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#69866C" opacity="0.7">Длинный путь</text>
+</svg>

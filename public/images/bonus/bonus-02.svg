@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- unknown trip: question mark over a map -->
+  <rect x="80" y="140" width="240" height="240" rx="12" fill="#F0E9DC" stroke="#85739A" stroke-width="4"/>
+  <path d="M90 220 H370 M90 320 H370 M180 150 V370 M280 150 V370" stroke="#85739A" stroke-width="2" opacity="0.3"/>
+  <circle cx="230" cy="260" r="40" fill="#85739A" opacity="0.15"/>
+  <path d="M230 235 q0 -60 40 -60 q40 0 40 40 q0 40 -40 40" stroke="#85739A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="230" cy="300" r="6" fill="#85739A"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#85739A" opacity="0.8">Неизвестное путешествие</text>
+</svg>

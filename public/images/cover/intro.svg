@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <circle cx="330" cy="90" r="80" fill="#501E2B"/>
+  <circle cx="330" cy="90" r="56" fill="#F0E9DC"/>
+  <!-- open door leading to a path -->
+  <g fill="none" stroke="#501E2B" stroke-width="5" stroke-linecap="round">
+    <path d="M120 460 L120 180 L200 140 L280 180 L280 460"/>
+    <path d="M120 180 L200 140 L200 460" opacity="0.35"/>
+    <path d="M200 460 L200 300 L216 296 L216 460" opacity="0.5"/>
+  </g>
+  <!-- horizon + sun -->
+  <circle cx="200" cy="120" r="26" fill="#C68F91"/>
+  <path d="M60 300 Q200 240 340 300" stroke="#501E2B" stroke-width="4" fill="none" opacity="0.25"/>
+  <path d="M40 460 Q200 400 360 460" stroke="#501E2B" stroke-width="4" fill="none" opacity="0.15"/>
+  <text x="60" y="455" font-family="Georgia, serif" font-size="22" fill="#501E2B" opacity="0.55">Дверь открыта</text>
+</svg>

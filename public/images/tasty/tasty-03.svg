@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- dinner exchange: two plates facing each other -->
+  <ellipse cx="130" cy="330" rx="70" ry="42" fill="#F0E9DC" stroke="#B56F70" stroke-width="4"/>
+  <ellipse cx="270" cy="330" rx="70" ry="42" fill="#F0E9DC" stroke="#B56F70" stroke-width="4"/>
+  <path d="M90 340 q40 -30 80 0" stroke="#B56F70" stroke-width="4" fill="none" opacity="0.5"/>
+  <path d="M230 340 q40 -30 80 0" stroke="#B56F70" stroke-width="4" fill="none" opacity="0.5"/>
+  <!-- two hands / hearts -->
+  <path d="M200 280 c-6 -14 -24 -14 -24 0 c0 10 14 18 24 26 c10 -8 24 -16 24 -26 c0 -14 -18 -14 -24 0" fill="#B56F70"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#B56F70" opacity="0.7">Обмен ужином</text>
+</svg>

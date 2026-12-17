@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- bar passport: a booklet + three stamps -->
+  <rect x="100" y="140" width="180" height="230" rx="12" fill="#F0E9DC" stroke="#85739A" stroke-width="4"/>
+  <path d="M190 140 L190 370" stroke="#85739A" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- three stops -->
+  <circle cx="150" cy="210" r="16" fill="#85739A" opacity="0.3"/>
+  <circle cx="230" cy="210" r="16" fill="#85739A" opacity="0.3"/>
+  <circle cx="150" cy="290" r="16" fill="#85739A" opacity="0.3"/>
+  <circle cx="230" cy="290" r="16" fill="#85739A" opacity="0.3"/>
+  <circle cx="190" cy="345" r="12" fill="#85739A"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#85739A" opacity="0.8">Барный паспорт</text>
+</svg>

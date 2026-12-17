@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- countryside + thermos + snack -->
+  <path d="M40 330 Q120 280 200 330 T360 330" stroke="#69866C" stroke-width="4" fill="none" opacity="0.3"/>
+  <path d="M-20 390 Q120 330 400 420 L400 500 L-20 500 Z" fill="#69866C" opacity="0.12"/>
+  <!-- thermos -->
+  <g fill="#F0E9DC" stroke="#69866C" stroke-width="4">
+    <rect x="120" y="240" width="56" height="120" rx="10"/>
+    <rect x="128" y="220" width="40" height="22" rx="6"/>
+  </g>
+  <!-- snack -->
+  <circle cx="250" cy="360" r="24" fill="#F0E9DC" stroke="#69866C" stroke-width="4"/>
+  <path d="M230 352 q20 -12 40 0" stroke="#69866C" stroke-width="3" fill="none"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#69866C" opacity="0.7">Загородная вылазка</text>
+</svg>

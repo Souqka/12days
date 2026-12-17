@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F0E9DC"/>
+  <!-- blind tasting: blindfold + small card rows -->
+  <circle cx="200" cy="220" r="54" fill="#F0E9DC" stroke="#85739A" stroke-width="4"/>
+  <path d="M170 200 q30 -18 60 0" stroke="#85739A" stroke-width="4" fill="none" opacity="0.6"/>
+  <path d="M168 236 q32 16 64 0" stroke="#85739A" stroke-width="4" fill="none" opacity="0.6"/>
+  <!-- four small tasting cards -->
+  <rect x="120" y="300" width="70" height="26" rx="5" fill="#F0E9DC" stroke="#85739A" stroke-width="3"/>
+  <rect x="205" y="300" width="70" height="26" rx="5" fill="#F0E9DC" stroke="#85739A" stroke-width="3"/>
+  <rect x="120" y="340" width="70" height="26" rx="5" fill="#F0E9DC" stroke="#85739A" stroke-width="3"/>
+  <rect x="205" y="340" width="70" height="26" rx="5" fill="#F0E9DC" stroke="#85739A" stroke-width="3"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="20" fill="#85739A" opacity="0.8">Вкусовой эксперимент</text>
+</svg>
