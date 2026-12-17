@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local env
+.env
+.env.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log
+
+# TS build cache and build info
+*.tsbuildinfo
+.vite/
+
+# AOS control state
+.doaid/
